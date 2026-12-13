@@ -1,0 +1,6 @@
+{
+  "name": "VANTIQ Global Solutions",
+  "description": "Enterprise software development, E-Commerce, CRM, ERP, billing systems, mobile apps, and digital marketing by VANTIQ Global Solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
